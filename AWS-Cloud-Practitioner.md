@@ -1,0 +1,1 @@
+# Anotações - AWS Cloud Practitioner
