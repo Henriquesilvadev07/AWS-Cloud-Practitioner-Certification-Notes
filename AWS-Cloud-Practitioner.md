@@ -37,3 +37,5 @@
   - **Amazon Route 53:** Serviço de DNS gerenciado e roteamento de tráfego (inclusive com políticas de latência e failover).
   - **AWS Outposts (quando abordado o continuum híbrido):** Leva infraestrutura e APIs da AWS para data centers locais.
   - **AWS CloudFormation (quando abordada automação/IaC):** Provisiona e atualiza conjuntos de recursos AWS de forma declarativa e repetível.
+
+  .
