@@ -38,4 +38,6 @@
   - **AWS Outposts (quando abordado o continuum híbrido):** Leva infraestrutura e APIs da AWS para data centers locais.
   - **AWS CloudFormation (quando abordada automação/IaC):** Provisiona e atualiza conjuntos de recursos AWS de forma declarativa e repetível.
 
-  
+  revisado.
+
+  .
