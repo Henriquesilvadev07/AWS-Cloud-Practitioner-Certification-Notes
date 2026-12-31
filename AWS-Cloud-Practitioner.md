@@ -15,13 +15,15 @@
   - **Elastic Load Balancing (ELB):** Distribui requisições entre múltiplas instâncias/alvos para evitar sobrecarga e aumentar disponibilidade.
   - **Amazon EC2 Auto Scaling (quando abordada a escala automática):** Ajusta a quantidade de instâncias EC2 automaticamente conforme métricas ou agendamentos.
   - **Serviços de mensageria/filas (ex.: Amazon SQS / SNS, quando citados no tópico de desacoplamento):** Ajudam a separar etapas de processamento para que um pico não derrube o sistema inteiro.
+  (SQS = Fila de mensagens, protege contra picos e desacopla o processamento)
+  (SNS = topicos de notificacao, espalha eventos para varios destinos, inclusive filas SQS no padrao fan-out)
 
 ---
 
 ## Módulo 3 — Explorando Serviços de Computação
 - **Conceitos-chave:** Reduzir gerenciamento de servidores (do IaaS/EC2 ao serverless), empacotamento em contêineres, orquestração de clusters e escolha de compute por perfil de carga.
 - **Serviços mencionados:**
-  - **AWS Lambda:** Computação serverless orientada a eventos; você envia o código e a AWS executa e escala sem gerenciar servidores.
+  - **AWS Lambda:** Computação serverless orientada a eventos; você envia o código e a AWS executa e escala sem gerenciar servidores. (funcionando por requisicoes e servicos que nao precisam estar ativos o tempo todo)
   - **Amazon ECS (Elastic Container Service):** Orquestrador de contêineres nativo da AWS, organizado em clusters, serviços e tarefas.
   - **Amazon EKS (Elastic Kubernetes Service):** Serviço gerenciado de Kubernetes na AWS (control plane gerenciado pela AWS) para equipes que já usam o ecossistema Kubernetes.
   - **AWS Fargate:** Mecanismo de computação serverless para contêineres (usado com ECS ou EKS) que elimina o gerenciamento de instâncias/nós subjacentes.
