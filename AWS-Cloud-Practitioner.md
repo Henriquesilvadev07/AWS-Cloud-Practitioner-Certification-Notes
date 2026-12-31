@@ -1,7 +1,7 @@
 # Anotações - AWS Cloud Practitioner
 
 ## Módulo 1 — Introdução à Nuvem AWS
-- **Conceitos-chave:** Computação sob demanda, pay-as-you-go, modelos de implantação (Cloud, híbrido e on-premises), 6 vantagens da nuvem (CapEx vs. OpEx, agilidade, economia de escala) e Modelo de Responsabilidade Compartilhada (AWS = segurança da nuvem; cliente = segurança na nuvem).
+- **Conceitos-chave:** Computação sob demanda, pay-as-you-go, modelos de implantação (Cloud, híbrido e on-premises), 6 vantagens da nuvem (CapEx (Gasto alto e antecipado em infra física) vs. OpEx(Gasto contínuo e sob demanda conforme utilizaçao), agilidade, economia de escala) e Modelo de Responsabilidade Compartilhada (AWS = segurança da nuvem; cliente = segurança na nuvem).
 - **Serviços mencionados:**
   - **AWS Management Console / CLI / SDKs:** Formas de acessar e operar recursos na nuvem (em geral citados como porta de entrada do curso).
   - **AWS IAM (menção introdutória):** Identidades e permissões, frequentemente lembrado ao falar da parte do cliente na responsabilidade compartilhada (o foco maior vem nos módulos de segurança).
