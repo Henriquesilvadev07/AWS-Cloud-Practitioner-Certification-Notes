@@ -35,7 +35,7 @@
 - **Conceitos-chave:** Distribuição geográfica, isolamento de falhas, alta disponibilidade, tolerância a falhas, baixa latência e automação de infraestrutura.
 - **Serviços mencionados:**
   - **Regiões e Zonas de Disponibilidade (AZs):** Não são "serviços" de aplicação, mas a base física da infraestrutura global da AWS (com Local Zones e Wavelength Zones aparecendo em cenários de latência muito baixa).
-  - **Amazon CloudFront:** Rede de distribuição de conteúdo (CDN) que entrega arquivos e respostas a partir de locais de borda (edge locations) próximos ao usuário.
+  - **Amazon CloudFront:** Rede de distribuição de conteúdo (CDN) que entrega arquivos e respostas a partir de locais de borda (edge locations) próximos ao usuário. (Cache)
   - **Amazon Route 53:** Serviço de DNS gerenciado e roteamento de tráfego (inclusive com políticas de latência e failover).
   - **AWS Outposts (quando abordado o continuum híbrido):** Leva infraestrutura e APIs da AWS para data centers locais.
   - **AWS CloudFormation (quando abordada automação/IaC):** Provisiona e atualiza conjuntos de recursos AWS de forma declarativa e repetível.
