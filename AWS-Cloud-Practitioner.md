@@ -26,7 +26,7 @@
   - **AWS Lambda:** Computação serverless orientada a eventos; você envia o código e a AWS executa e escala sem gerenciar servidores. (funcionando por requisicoes e servicos que nao precisam estar ativos o tempo todo)
   - **Amazon ECS (Elastic Container Service):** Orquestrador de contêineres nativo da AWS, organizado em clusters, serviços e tarefas.
   - **Amazon EKS (Elastic Kubernetes Service):** Serviço gerenciado de Kubernetes na AWS (control plane gerenciado pela AWS) para equipes que já usam o ecossistema Kubernetes.
-  - **AWS Fargate:** Mecanismo de computação serverless para contêineres (usado com ECS ou EKS) que elimina o gerenciamento de instâncias/nós subjacentes.
+  - **AWS Fargate:** Mecanismo de computação serverless para contêineres (usado com ECS ou EKS) que elimina o gerenciamento de instâncias/nós subjacentes. (voce especifica as regras e necessidades do container e a AWS cuida do resto provisionando a infraestrutura isolada, roda o container e escala automaticamente)
   - **AWS Elastic Beanstalk (quando citado como PaaS/plataforma):** Abstrai parte do provisionamento e deploy de aplicações web.
 
 ---
